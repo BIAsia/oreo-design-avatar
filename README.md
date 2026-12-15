@@ -1,6 +1,7 @@
 # @oreo-design/avatar
 
 [![npm](https://img.shields.io/npm/v/%40oreo-design%2Favatar)](https://www.npmjs.com/package/@oreo-design/avatar)
+[![npm downloads](https://img.shields.io/npm/dm/%40oreo-design%2Favatar)](https://www.npmjs.com/package/@oreo-design/avatar)
 [![CI](https://github.com/BIAsia/oreo-design-avatar/actions/workflows/ci.yml/badge.svg)](https://github.com/BIAsia/oreo-design-avatar/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 
